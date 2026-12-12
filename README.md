@@ -39,7 +39,7 @@
 -->
 
 <h3>💫 About Me:</h3>
-Proactive Software Engineer / AI Engineer passionate about building fast, intelligent, and scalable applications. Experienced in solving real client problems through web development and automation, while continuously exploring AI‑powered solutions.
+Proactive Software Engineer / AI Engineer passionate about building fast, intelligent, and scalable applications. Experienced in solving real client problems through web development and workflow automation , while continuously exploring AI‑powered solutions.
 
 ## 🚀 What I'm Up To
 
