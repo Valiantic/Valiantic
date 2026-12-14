@@ -46,7 +46,8 @@ Proactive Software Engineer / AI Engineer passionate about building fast, intell
 - 🌱 I’m currently learning more in-depth about Generative AI
 - 🤖 Experimenting different AI models by intergrating it on web applications
 - ⚙️ Creating AI automations
-- 💻  Working on self-projects daily 
+- 💻 Working on self-projects daily
+- 🙌 Open for client collaboration 
 
 <h3 align="center">Connect with me:</h3>
 <div align="center">
